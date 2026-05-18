@@ -5,5 +5,6 @@ void setup() {
 }
 
 void loop() {
+  Serial.println("ESP32-CAM workspace ready");
   delay(1000);
 }
